@@ -1,0 +1,59 @@
+Overview
+This project explains social engineering attacks and how attackers manipulate human behavior to gain access to sensitive information like passwords, financial data, and confidential details. It focuses on real-world scenarios, common attack methods, impacts, and prevention techniques.
+
+🎯 Objectives
+Understand social engineering attacks
+Identify common attack techniques
+Analyze real-world case studies
+Highlight risks and vulnerabilities
+Provide prevention strategies
+🚨 Types of Attacks
+1. Phishing
+
+Fake emails or messages used to trick users into sharing sensitive data.
+
+2. Pretexting
+
+Attackers create fake identities (like IT staff) to gain trust and extract information.
+
+3. Baiting
+
+Luring users with free offers or infected devices (e.g., USB drives).
+
+4. Tailgating
+
+Unauthorized person gains physical access by following authorized individuals.
+
+5. Quid Pro Quo
+
+Offering services or rewards in exchange for sensitive information.
+
+📊 Case Studies
+Google & Facebook Phishing Scam
+Time: 2013–2015
+Loss: Over $100 million
+Method: Fake invoices and spoofed emails
+Twitter Bitcoin Scam
+Year: 2020
+Impact: 130+ accounts hacked
+Method: Social engineering of employees
+⚠️ Impacts
+Financial loss
+Data breaches
+Identity theft
+Unauthorized access
+Reputation damage
+🛡️ Prevention
+Verify email senders and identities
+Avoid suspicious links
+Use strong passwords and MFA
+Do not share sensitive information
+Follow security policies
+Stay aware and trained
+💡 Key Points
+Targets human psychology
+Uses trust, fear, and urgency
+Easy to execute but highly effective
+Awareness is the best defense
+📌 Conclusion
+Social engineering attacks are increasing and becoming more advanced. Understanding these attacks and practicing safe online behavior is essential to prevent security breaches and protect both individuals and organizations.
